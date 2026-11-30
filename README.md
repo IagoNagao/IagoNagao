@@ -10,10 +10,10 @@ Atualmente cursando o 4º semestre de Análise e Desenvolvimento de Sistemas na 
 
 <p align="left">
   <a href="https://github.com/IagoNagao">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=IagoNagao&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
   </a>
   <a href="https://github.com/IagoNagao">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IagoNagao&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
   </a>
 </p>
 
