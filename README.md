@@ -8,6 +8,15 @@ Atualmente cursando o 4º semestre de Análise e Desenvolvimento de Sistemas na 
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,vscode,python,c,cs,mysql)](https://skillicons.dev)
 
+<p align="left">
+  <a href="https://github.com/IagoNagao">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
+  </a>
+  <a href="https://github.com/IagoNagao">
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+  </a>
+</p>
+
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/seuusuario)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seuperfil)
