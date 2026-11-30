@@ -2,11 +2,11 @@
 
 ## 💻 Desenvolvedor de Software
 
-Sou Iago Nagao (ele/dele) — Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e apaixonado por tecnologia. Tenho interesse em desenvolvimento de software, criação de interfaces modernas e construção de projetos que unem criatividade e inovação. No meu tempo livre, gosto de estudar novas tecnologias, desenvolver projetos pessoais e aprimorar constantemente minhas habilidades como programador.
+Atualmente cursando o 4º semestre de Análise e Desenvolvimento de Sistemas na UNIP. Tenho interesse em desenvolvimento de software, criação de interfaces modernas e construção de projetos que unem criatividade e inovação. No meu tempo livre, gosto de estudar novas tecnologias, desenvolver projetos pessoais e aprimorar constantemente minhas habilidades como programador.
 
 ## Habilidades
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,vscode,python,c,cs,mysql,dotnet,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,vscode,python,c,cs,mysql)](https://skillicons.dev)
 
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/seuusuario)
